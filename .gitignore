@@ -1,0 +1,5 @@
+pics/
+_site/
+.jekyll-cache/
+core
+core.*
