@@ -4,3 +4,4 @@ baseurl: /reposteria-angy
 exclude:
   - pics
   - README.md
+lang: es-MX
