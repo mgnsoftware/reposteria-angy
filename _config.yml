@@ -1,0 +1,6 @@
+title: Repostería Angy
+url: https://mgnsoftware.github.io
+baseurl: /reposteria-angy
+exclude:
+  - pics
+  - README.md
